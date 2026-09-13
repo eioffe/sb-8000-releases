@@ -7,12 +7,11 @@ This repo holds installable builds only. The source lives in a separate private 
 
 ## Download
 
-**[⬇ Latest release](../../releases/latest)** — or grab
-[`sb-8000-1.0-debug.apk`](sb-8000-1.0-debug.apk) directly from this repo.
+**[⬇ Download page](https://eioffe.github.io/sb-8000-releases/)** — open it on the phone. It always has the
+latest build, with its version and SHA-256.
 
-| Version | Size | SHA-256 |
-|---|---|---|
-| 1.0 | 11.3 MB | `e8138d0bec171f47d634eae682a1afd3a161167101276b0e00f780e85f8b7323` |
+The page is published automatically from the `gh-pages` branch. The hand-built 1.0 is still
+here as [`sb-8000-1.0-debug.apk`](sb-8000-1.0-debug.apk) and under [releases](../../releases/tag/v1.0).
 
 Android **8.0 (API 26) or newer**. There is no iPhone build here.
 
@@ -39,9 +38,7 @@ live in the app's own private storage and are deleted when the app is uninstalle
 
 ## A note on updates
 
-These are debug-signed builds. They do not expire, and they survive reboots. But the signing
-key belongs to the machine that built them, so a future APK built anywhere else will refuse
-to install over this one — Android treats a changed signature as a different app. If that
-happens, uninstall first, which does erase saved clips.
+Every build, 1.0 included, is signed with the same key, so a new one installs straight over
+the old and keeps your clips. Do not uninstall to update: that erases saved clips.
 
 The display font is [VT323](https://fonts.google.com/specimen/VT323), SIL Open Font License.
